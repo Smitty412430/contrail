@@ -16,6 +16,15 @@ h1 { font: 400 clamp(4.5rem, 14vh, 8.5rem)/.82 var(--din); margin: 0 0 clamp(1re
 #note { min-height: 4.6em; max-width: 21rem; margin: 1.1rem 0 0; line-height: 1.45; }
 #result { max-width: 22rem; margin: 0 0 1.1rem; line-height: 1.45; }
 #result:empty { display: none; }
+#menu.code h1 { font-size: clamp(4.5rem, 15vh, 8rem); letter-spacing: .06em; user-select: text; -webkit-user-select: text; }
+#netWord { max-width: 22rem; margin: 0 0 1.1rem; line-height: 1.45; font-weight: 600; color: var(--gold); }
+#netLink { max-width: 22rem; margin: 0 0 1.1rem; font-size: .9rem; line-height: 1.4; overflow-wrap: anywhere; user-select: text; -webkit-user-select: text; }
+#netWord:empty, #netLink:empty { display: none; }
+#menu.net #items { min-height: 7rem; }
+@media (max-height: 620px) { #menu.net #hint { display: none; } #menu.net #note { min-height: 0; } #menu.net h1 { font-size: 3rem; margin-bottom: .6rem; } #menu.net #result, #menu.net #netWord, #menu.net #netLink { margin-bottom: .6rem; } }   
+#netCode { width: 13rem; flex: none; margin: 0 0 1.1rem; padding: .35rem .8rem .15rem; border: 2px solid var(--pale); background: var(--ink); color: var(--gold); font: 400 2.6rem/1.1 var(--din); letter-spacing: .14em; text-transform: uppercase; }
+#netCode:focus { outline: none; border-color: var(--gold); }
+#netCode::placeholder { color: #5f7889; }
 #hint { max-width: 19rem; margin: .6rem 0 0; font-size: .85rem; line-height: 1.4; color: #b4c6d0; }
 #loading { position: fixed; inset: 0; display: grid; place-items: center; background: var(--slate); font: 400 2.4rem var(--din); }
 #err { position: fixed; right: 1rem; top: 1rem; max-width: 40rem; padding: 1rem; background: var(--red); color: #fff; font-size: .85rem; white-space: pre-wrap; z-index: 9; }
